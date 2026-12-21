@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport">
+    <title>Product Detail </title>
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+<header>
+<!-- Navbar -->
+<nav class="p-4">
+<div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
+  <a href="" class="flex-shrink-0 mx-auto lg:mx-0">
+  <img src="https://galaxybags.com.pk/cdn/shop/files/Galaxy_bags-07_180x.jpg?v=1709723247"
+  alt="Galaxy Bags Logo" class="w-18 h-auto"></a>
+<div class="flex md:flex-row flex-col font-bold text-sm gap-6">
+  <a href="home.html">HOME</a>
+  <a href="collection.html">COLLECTION</a>
+  <a href="#">SALE</a>
+  <a href="contact.html">CONTACT US</a>
+  <a href="About.html">ABOUT US</a>
+  <a href="reviews.html">REVIEWS</a>
+</div> 
+<div class="flex md:gap-6 gap-4">
+  <a href="#"><img src="images/mag.svg" alt="Magnifier" class="w-8 md:w-7 md:h-7 h-8"></a>
+  <a href="#"><img src="images/heart.svg" alt="Heart" class="w-8 md:w-7 md:h-7 h-8"></a>
+  <a href="#"><img src="images/cart.svg" alt="Cart" class="w-8 md:w-7 md:h-7 h-8" ></a>
+  </div>
+</div>
+</nav>
+</header>
+<!-- Main Product Detail Section -->
+<main class="max-w-7xl mx-auto p-5">
+<section></section>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+        
+        <!-- Left Side: Image with Discount Badge -->
+        <div class="relative border bg-gray-50 p-6 flex justify-center items-center">
+            <span class="absolute top-4 left-4 bg-green-950 text-white text-xs font-bold px-2.5 py-1">
+                -40%
+            </span>
+            <img src="https://galaxybags.com.pk/cdn/shop/files/GB-3-Pcs-Sets-Men-_-Women-Waterproof-GB-Backpack-4105-GALAXY-BAGS-89692611.jpg?v=1724601383" alt="Laptop Bag" class="w-full max-w-md h-auto object-contain">
+        </div>
+
+        <!-- Right Side: Details matching your screenshot -->
+        <div>
+            <h1 class="text-2xl md:text-3xl font-bold text-gray-900">
+                HP 15.6" Essential Waterproof Laptop Bag
+            </h1>
+
+            <!-- Star Rating -->
+            <div class="flex items-center gap-2 mt-2">
+                <span class="text-yellow-400 text-lg">★★★★★</span>
+                <span class="text-sm text-gray-600">14 Reviews</span>
+            </div>
+
+            <!-- Trustscore Badge -->
+            <div class="flex items-center gap-2 mt-2 text-sm">
+                <span class="bg-emerald-600 text-white px-1.5 py-0.5 text-xs font-bold">★ ★ ★ ★ ★</span>
+                <span class="font-bold text-gray-800">Trustscore 4.5</span>
+                <span class="text-gray-500">| 2,500+ reviews</span>
+            </div>
+
+            <!-- Live Viewers -->
+            <div class="flex items-center gap-2 mt-3 text-sm text-red-600 font-semibold">
+                <span>👤 15 people are viewing this</span>
+                <span class="bg-green-100 text-green-800 text-xs px-2 py-0.5 font-bold">LIVE</span>
+            </div>
+
+            <!-- Quantity Selector -->
+            <div class="mt-5">
+                <label class="block text-sm font-semibold text-gray-700 mb-2">Quantity:</label>
+                <div class="inline-flex items-center border border-gray-300">
+                    <button type="button" class="px-4 py-2 text-lg font-bold hover:bg-gray-100">-</button>
+                    <input type="text" value="1" readonly class="w-12 text-center font-bold text-sm">
+                    <button type="button" class="px-4 py-2 text-lg font-bold hover:bg-gray-100">+</button>
+                </div>
+            </div>
+
+            <!-- Subtotal & Discounted Price -->
+            <p class="text-sm text-gray-700 mt-4">
+                Subtotal: <span class="font-bold">Rs.1,800.00</span>
+            </p>
+            <div class="flex items-center gap-3 mt-1">
+                <span class="text-gray-500 line-through text-lg font-semibold">Rs.3,000.00</span>
+                <span class="text-red-600 text-xl font-bold">Rs.1,800.00</span>
+            </div>
+
+            <!-- Stock Urgency Box -->
+            <div class="border border-gray-400 text-center py-3 mt-5 font-bold text-sm text-gray-800">
+                Only 7 left at this price!
+            </div>
+
+            <!-- Colors Option -->
+            <div class="mt-5">
+                <p class="text-sm font-semibold text-gray-700 mb-2">Colors:</p>
+                <div class="flex gap-3">
+                    <span class="w-7 h-7 rounded-full bg-gray-800 border-2 border-black cursor-pointer"></span>
+                    <span class="w-7 h-7 rounded-full bg-slate-600 border cursor-pointer"></span>
+                    <span class="w-7 h-7 rounded-full bg-black border cursor-pointer"></span>
+                </div>
+            </div>
+
+            <!-- Add to Cart & Buy Now Buttons -->
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                <button onclick="alert('Bag Cart mein add ho gaya hai!')" class="flex-1 bg-green-950 text-white font-bold py-3.5 hover:bg-white hover:text-black hover:border cursor-pointer">
+                    ADD TO CART
+                </button>
+                <button onclick="alert('Order page par ja rahe hain...')" class="flex-1 bg-black text-white font-bold py-3.5 hover:bg-gray-800 cursor-pointer">
+                    BUY IT NOW
+                </button>
+            </div>
+
+            <!-- Back to Level 2 -->
+            <div class="mt-6 pt-4 border-t">
+                <a href="laptop.html" class="text-sm font-bold text-gray-700 hover:underline">
+                    &larr; Back to Laptop Bags
+                </a>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- Footer -->
+    <footer class="bg-gray-900 text-white p-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+		<div><img src="https://galaxybags.com.pk/cdn/shop/files/Galaxy_bags-07_180x.jpg?v=1709723247"
+		alt="Galaxy Bags Logo" class="w-18 h-auto">
+		<p class="mt-12">Galaxy Bags is a trusted Pakistani brand offering stylish, durable, and affordable imported bags for men and women since 2021.</p>
+	</div>
+	<div class="flex flex-col">
+		<h3 class="font-bold text-xl">Customer Service</h3>
+		<a href="SearchBag.html" class="mt-2 hover:underline">Search Bags</a>
+		<a href="#" class="mt-2 hover:underline">About Us</a>
+		<a href="#" class="mt-2 hover:underline">Contact Us</a>
+		<a href="#" class="mt-2 hover:underline">Track Your Order</a>
+		<a href="#" class="mt-2 hover:underline">Customer Reviews</a>
+	</div>
+	<div class="flex flex-col">
+		<h3 class="font-bold text-xl">Customer Service</h3>
+		<a href="#" class="mt-2 hover:underline">Term Of Service</a>
+		<a href="#" class="mt-2 hover:underline">Privacy Policy</a>
+		<a href="#" class="mt-2 hover:underline">Return & Refund Policy</a>
+		<a href="#" class="mt-2 hover:underline">Shipping Policy</a>
+	</div>
+	<div class="flex flex-col">
+		<h3 class="font-bold text-xl">ADDRESS</h3>
+		<p class="mt-2">
+			1st Floor, ETIHAD Plaza, Iqbal Rd,
+			Committe Chowk, Rawalpindi, 46000
+		</p>
+		<p class="mt-3">eshop@galaxybags.com.pk</p>
+  <div class="flex">
+	<a href="#"><img src="images/facebook.svg" alt="Facebook Logo" class="w-8 mt-5 h-8 brightness-0 invert "></img></a>
+    <a href="#"><img src="images/instagram.svg" alt="Instagram Logo" class="w-8 mt-5  h-auto brightness-0 invert"></img></a>
+    <a href="#"><img src="images/ticktok.svg" alt="ticktok Logo" class="w-8 mt-5 h-8 brightness-0 invert"></img></a>
+    <a href="#"><img src="images/youtube.svg" alt="youtube Logo" class="w-8 mt-5  h-8 brightness-0 invert"></img></a>
+    <a href="#"><img src="images/twitter.svg" alt="twitter Logo" class="w-8 mt-5  h-8 brightness-0 invert"></img></a>
+    </div>
+    </div>
+    </div>
+        <p class="text-center text-sm mt-6">
+                  © 2026 Galaxy Bags
+        </p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Reviews | VELORA - Modern Bags</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+<header>
+<!--NavBar-->
+<nav class="p-4">
+ <div class="max-w-7xl mx-auto flex flex-wrap justify-between gap-4">
+  <a href="" class="flex-shrink-0 mx-auto lg:mx-0 ">
+  <img src="https://galaxybags.com.pk/cdn/shop/files/Galaxy_bags-07_180x.jpg?v=1709723247"
+   alt="Galaxy Bags Logo" class="w-18 h-auto"></a>
+ <div class="flex-col  md:flex-row flex font-bold text-sm gap-6">
+   <a href="home.html">HOME</a>
+   <a href="collection.html">COLLECTION</a>
+   <a href="#">SALE</a>
+   <a href="contact.html">CONTACT US</a>
+   <a href="About.html">ABOUT US</a>
+   <a href="reviews.html">REVIEWS</a>
+ </div> 
+ <div class="flex md:gap-6 gap-4">
+   <a href="#"><img src="images/mag.svg" alt="Magnifier"class="w-8 md:w-7 md:h-7 h-8"></a>
+   <a href="#"><img src="images/heart.svg" alt="Heart"class="w-8 md:w-7 md:h-7 h-8"></a>
+   <a href="#"><img src="images/cart.svg"class="w-8 md:w-7 md:h-7 h-8" ></a>
+  </div>
+</nav>
+</header>   
+  <!-- Main Reviews Section -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <h1 class="text-xl sm:text-2xl font-extrabold tracking-wide uppercase text-gray-900 mb-8">
+      VELORA CUSTOMER REVIEWS
+    </h1>
+
+    <!-- Rating Overview & Write Review Button -->
+    <section class="border-b border-gray-200 pb-8">
+      <h2 class="text-lg font-bold text-gray-800 mb-6">Customer Reviews</h2>
+
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+        <!-- Left & Middle: Overall Score + Star Progress Bars -->
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-8 sm:gap-14 w-full md:w-auto">
+          <!-- Average Rating -->
+          <div class="text-center">
+            <div class="text-4xl font-extrabold text-gray-900">4.9</div>
+            <div class="text-amber-400 text-lg tracking-wider my-1">★★★★★</div>
+            <p class="text-xs text-gray-500">4074 reviews</p>
+          </div>
+
+          <!-- Star Breakdown Bars -->
+          <div class="space-y-2 w-full sm:w-72 text-xs text-gray-600">
+            <div class="flex items-center gap-3">
+              <span class="w-10">5 Star</span>
+              <div class="flex-1 bg-gray-200 h-2 rounded-full overflow-hidden">
+                <div class="bg-amber-400 h-full w-[92%]"></div>
+              </div>
+              <span class="w-8 text-right">3821</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-10">4 Star</span>
+              <div class="flex-1 bg-gray-200 h-2 rounded-full overflow-hidden">
+                <div class="bg-amber-400 h-full w-[12%]"></div>
+              </div>
+              <span class="w-8 text-right">233</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-10">3 Star</span>
+              <div class="flex-1 bg-gray-200 h-2 rounded-full overflow-hidden">
+                <div class="bg-amber-400 h-full w-[3%]"></div>
+              </div>
+              <span class="w-8 text-right">8</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-10">2 Star</span>
+              <div class="flex-1 bg-gray-200 h-2 rounded-full overflow-hidden">
+                <div class="bg-amber-400 h-full w-[1%]"></div>
+              </div>
+              <span class="w-8 text-right">2</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span class="w-10">1 Star</span>
+              <div class="flex-1 bg-gray-200 h-2 rounded-full overflow-hidden">
+                <div class="bg-amber-400 h-full w-[4%]"></div>
+              </div>
+              <span class="w-8 text-right">10</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Write a Store Review Toggle Button -->
+        <a href="#writeReviewSection" class="bg-black text-white text-xs font-semibold px-6 py-3 rounded hover:bg-gray-800 transition">
+          Write a store review
+        </a>
+      </div>
+
+      <!-- Tabs -->
+      <div class="flex items-center gap-6 mt-10 text-sm">
+        <button class="font-bold text-black border-b-2 border-black pb-2">Reviews (4074)</button>
+        <button class="text-gray-500 hover:text-black pb-2">Store reviews (3)</button>
+      </div>
+    </section>
+
+    <!-- Write a Review Form (Ready for Backend CRUD Integration) -->
+    <section id="writeReviewSection" class="my-8 bg-gray-50 border border-gray-200 rounded-lg p-6 max-w-2xl mx-auto">
+      <h3 class="text-base font-bold text-gray-900 mb-4">Write a Review</h3>
+      <form id="reviewForm" class="space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <input type="text" id="reviewerName" placeholder="Your Name (e.g. Ayesha K.)" required
+            class="w-full border border-gray-300 bg-white px-3 py-2 rounded text-sm focus:outline-none focus:border-black" />
+          <input type="email" id="reviewerEmail" placeholder="Your Email" required
+            class="w-full border border-gray-300 bg-white px-3 py-2 rounded text-sm focus:outline-none focus:border-black" />
+        </div>
+        <select id="reviewRating" class="w-full border border-gray-300 bg-white px-3 py-2 rounded text-sm focus:outline-none focus:border-black">
+          <option value="5">★★★★★ (5 Stars - Excellent)</option>
+          <option value="4">★★★★☆ (4 Stars - Very Good)</option>
+          <option value="3">★★★☆☆ (3 Stars - Good)</option>
+          <option value="2">★★☆☆☆ (2 Stars - Fair)</option>
+          <option value="1">★☆☆☆☆ (1 Star - Poor)</option>
+        </select>
+        <input type="text" id="reviewImage" placeholder="Bag Image URL (Optional)"
+  class="w-full border border-gray-300 bg-white px-3 py-2 rounded text-sm focus:outline-none focus:border-black" />
+        <textarea id="reviewComment" rows="3" placeholder="Share your experience with VELORA bags..." required
+          class="w-full border border-gray-300 bg-white px-3 py-2 rounded text-sm focus:outline-none focus:border-black"></textarea>
+        <button type="submit" class="bg-black text-white text-xs font-semibold uppercase tracking-wider px-6 py-3 rounded hover:bg-gray-800 transition">
+          Submit Review
+        </button>
+      </form>
+    </section>
+
+    <!-- Filter Bar -->
+    <div class="flex justify-end my-6">
+      <select class="border border-gray-200 rounded px-3 py-1.5 text-xs text-gray-700 bg-white focus:outline-none">
+        <option>Featured</option>
+        <option>Highest Rating</option>
+        <option>Newest</option>
+      </select>
+    </div>
+    <!-- Customer Reviews Grid (All 8 Cards with Full Uncropped Bag Pictures) -->
+    <section id="reviewsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+      <!-- Card 1 -->
+      <div class="border border-gray-200 rounded-lg p-4 shadow-sm bg-white flex flex-col">
+        <div class="w-full h-52 bg-gray-50 rounded mb-4 flex items-center justify-center overflow-hidden p-2">
+          <img src="https://img.trustoo.io/pro/57982517295/2024/5/24/44BHmRkWB2.jpg?x-oss-process=style/trustoo_card_small" alt="Black Handbag"
+            class="max-h-full max-w-full object-contain" />
+        </div>
+        <div class="text-amber-400 text-sm mb-1">★★★★★</div>
+        <h4 class="font-bold text-sm text-gray-900">Muhammad R.</h4>
+        <p class="text-xs text-gray-600 flex items-center gap-1 mt-0.5 mb-3">
+          <span class="w-3.5 h-3.5 bg-black text-white rounded-full text-[9px] inline-flex items-center justify-center">✓</span>
+          Verified purchase
+        </p>
+        <p class="text-xs text-gray-700 leading-relaxed">
+          Bohat acha bag hy I am very satisfied with the stitching and leather quality. Received the exact same one!
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="border border-gray-200 rounded-lg p-4 shadow-sm bg-white flex flex-col">
+        <div class="w-full h-52 bg-gray-50 rounded mb-4 flex items-center justify-center overflow-hidden p-2">
+          <img src="https://galaxybags.com.pk/cdn/shop/files/Tote_Bag.png?crop=center&height=400&v=1753288193&width=400" alt="Classic Leather Tote Bag"
+            class="max-h-full max-w-full object-contain" />
+        </div>
+        <div class="text-amber-400 text-sm mb-1">★★★★★</div>
+        <h4 class="font-bold text-sm text-gray-900">Semabia N.</h4>
+        <p class="text-xs text-gray-600 flex items-center gap-1 mt-0.5 mb-3">
+          <span class="w-3.5 h-3.5 bg-black text-white rounded-full text-[9px] inline-flex items-center justify-center">✓</span>
+          Verified purchase
+        </p>
+        <p class="text-xs text-gray-700 leading-relaxed">
+          Good quality bag with fine finishing, I like it. Delivery on time, chat response time was excellent.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="border border-gray-200 rounded-lg p-4 shadow-sm bg-white flex flex-col">
+        <div class="w-full h-52 bg-gray-50 rounded mb-4 flex items-center justify-center overflow-hidden p-2">
+          <img src="https://galaxybags.com.pk/cdn/shop/files/Laptop_Bag.png?crop=center&height=400&v=1753288813&width=400" alt="Office Laptop Backpack"
+            class="max-h-full max-w-full object-contain" />
+        </div>
+        <div class="text-amber-400 text-sm mb-1">★★★★★</div>
+        <h4 class="font-bold text-sm text-gray-900">Rizwan A.</h4>
+        <p class="text-xs text-gray-600 flex items-center gap-1 mt-0.5 mb-3">
+          <span class="w-3.5 h-3.5 bg-black text-white rounded-full text-[9px] inline-flex items-center justify-center">✓</span>
+          Verified purchase
+        </p>
+        <p class="text-xs text-gray-700 leading-relaxed">
+          Acha bag ha tension free ho k buy krye recommended full. Great everyday laptop and office carry.
+        </p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="border border-gray-200 rounded-lg p-4 shadow-sm bg-white flex flex-col">
+        <div class="w-full h-52 bg-gray-50 rounded mb-4 flex items-center justify-center overflow-hidden p-2">
+          <img src="https://galaxybags.com.pk/cdn/shop/files/Handbags_3.png?crop=center&height=400&v=1753287905&width=400" alt="Premium HandBag"
+            class="max-h-full max-w-full object-contain" />
+        </div>
+        <div class="text-amber-400 text-sm mb-1">★★★★★</div>
+        <h4 class="font-bold text-sm text-gray-900">Sajawal A.</h4>
+        <p class="text-xs text-gray-600 flex items-center gap-1 mt-0.5 mb-3">
+          <span class="w-3.5 h-3.5 bg-black text-white rounded-full text-[9px] inline-flex items-center justify-center">✓</span>
+          Verified purchase
+        </p>
+        <p class="text-xs text-gray-700 leading-relaxed">
+          Bag quality is good and spacious enough for daily essentials. Loved the modern minimalist finish.
+        </p>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="border border-gray-200 rounded-lg p-4 shadow-sm bg-white flex flex-col">
+        <div class="w-full h-52 bg-gray-50 rounded mb-4 flex items-center justify-center overflow-hidden p-2">
+          <img src="https://galaxybags.com.pk/cdn/shop/files/Travel_Bag.png?crop=center&height=400&v=1753289614&width=400" alt="Travel Bags"
+            class="max-h-full max-w-full object-contain" />
+        </div>
+        <div class="text-amber-400 text-sm mb-1">★★★★★</div>
+        <h4 class="font-bold text-sm text-gray-900">Hamid B.</h4>
+        <p class="text-xs text-gray-600 flex items-center gap-1 mt-0.5 mb-3">
+          <span class="w-3.5 h-3.5 bg-black text-white rounded-full text-[9px] inline-flex items-center justify-center">✓</span>
+          Verified purchase
+        </p>
+        <p class="text-xs text-gray-700 leading-relaxed">
+          I just love this bag, same as shown in the pic, design and color combination is just amazing. InshaAllah I'll shop again from this store.
+        </p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="border border-gray-200 rounded-lg p-4 shadow-sm bg-white flex flex-col">
+        <div class="w-full h-52 bg-gray-50 rounded mb-4 flex items-center justify-center overflow-hidden p-2">
+          <img src="https://galaxybags.com.pk/cdn/shop/files/Crossbody_Bag_42.png?crop=center&height=400&v=1753288584&width=400" alt="Mini Crossbody Sling Bag"
+            class="max-h-full max-w-full object-contain" />
+        </div>
+        <div class="text-amber-400 text-sm mb-1">★★★★★</div>
+        <h4 class="font-bold text-sm text-gray-900">Mehvish H.</h4>
+        <p class="text-xs text-gray-600 flex items-center gap-1 mt-0.5 mb-3">
+          <span class="w-3.5 h-3.5 bg-black text-white rounded-full text-[9px] inline-flex items-center justify-center">✓</span>
+          Verified purchase
+        </p>
+        <p class="text-xs text-gray-700 leading-relaxed">
+          Woo jesa dekha wesa he mila first time order kiya acha bheja next time b achi cheez bhejna thanks VELORA!
+        </p>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="border border-gray-200 rounded-lg p-4 shadow-sm bg-white flex flex-col">
+        <div class="w-full h-52 bg-gray-50 rounded mb-4 flex items-center justify-center overflow-hidden p-2">
+          <img src="https://galaxybags.com.pk/cdn/shop/files/Women_Backpack_c9417a13-8ec8-42b1-b1c4-af3652f56085.png?crop=center&height=400&v=1753287839&width=400" alt="Women Backpack"
+            class="max-h-full max-w-full object-contain" />
+        </div>
+        <div class="text-amber-400 text-sm mb-1">★★★★★</div>
+        <h4 class="font-bold text-sm text-gray-900">Hira A.</h4>
+        <p class="text-xs text-gray-600 flex items-center gap-1 mt-0.5 mb-3">
+          <span class="w-3.5 h-3.5 bg-black text-white rounded-full text-[9px] inline-flex items-center justify-center">✓</span>
+          Verified purchase
+        </p>
+        <p class="text-xs text-gray-700 leading-relaxed">
+          Fast shipping time, this store is very attentive, and the backpack arrived in perfect condition with good packing. I highly recommend.
+        </p>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="border border-gray-200 rounded-lg p-4 shadow-sm bg-white flex flex-col">
+        <div class="w-full h-52 bg-gray-50 rounded mb-4 flex items-center justify-center overflow-hidden p-2">
+          <img src="https://galaxybags.com.pk/cdn/shop/files/Diaper_Bag.png?crop=center&height=400&v=1753288727&width=400" alt="Diaper Bags"
+            class="max-h-full max-w-full object-contain" />
+        </div>
+        <div class="text-amber-400 text-sm mb-1">★★★★★</div>
+        <h4 class="font-bold text-sm text-gray-900">Shahnoor L.</h4>
+        <p class="text-xs text-gray-600 flex items-center gap-1 mt-0.5 mb-3">
+          <span class="w-3.5 h-3.5 bg-black text-white rounded-full text-[9px] inline-flex items-center justify-center">✓</span>
+          Verified purchase
+        </p>
+        <p class="text-xs text-gray-700 leading-relaxed">
+          Very satisfied with my order. No problem in my order, reached before time. Packing was great and also satisfied with quality.
+        </p>
+      </div>
+    </section>
+  </main>
+<!--Fotter-->
+<footer class="bg-gray-900 text-white p-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+		<div><img src="https://galaxybags.com.pk/cdn/shop/files/Galaxy_bags-07_180x.jpg?v=1709723247"
+		 alt="Galaxy Bags Logo" class="w-18 h-auto">
+		 <p class="mt-12">Galaxy Bags is a trusted Pakistani brand offering stylish, durable, and affordable imported bags for men and women since 2021.</p>
+	    </div>
+	  <div class="flex flex-col">
+		<h3 class="font-bold text-xl">Customer Service</h3>
+		<a href="SearchBag.html" class="mt-2 hover:underline">Search Bags</a>
+		<a href="#" class="mt-2 hover:underline">About Us</a>
+		<a href="#" class="mt-2 hover:underline">Contact Us</a>
+		<a href="#" class="mt-2 hover:underline">Track Your Order</a>
+		<a href="#" class="mt-2 hover:underline">Customer Reviews</a>
+	  </div>
+	  <div class="flex flex-col">
+		<h3 class="font-bold text-xl">Customer Service</h3>
+		<a href="#" class="mt-2 hover:underline">Term Of Service</a>
+		<a href="#" class="mt-2 hover:underline">Privacy Policy</a>
+		<a href="#" class="mt-2 hover:underline">Return & Refund Policy</a>
+		<a href="#" class="mt-2 hover:underline">Shipping Policy</a>
+	  </div>
+	  <div class="flex flex-col">
+		<h3 class="font-bold text-xl">ADDRESS</h3>
+		<p class="mt-2">
+			1st Floor, ETIHAD Plaza, Iqbal Rd,
+			Committe Chowk, Rawalpindi, 46000
+		</p>
+		<p class="mt-3">eshop@galaxybags.com.pk</p>
+    <div class="flex">
+	  <a href="#"><img src="images/facebook.svg" alt="Facebook Logo" class="w-8 mt-5 h-8 brightness-0 invert "></img></a>
+    <a href="#"><img src="images/instagram.svg" alt="Instagram Logo" class="w-8 mt-5  h-auto brightness-0 invert"></img></a>
+    <a href="#"><img src="images/ticktok.svg" alt="ticktok Logo" class="w-8 mt-5 h-8 brightness-0 invert"></img></a>
+    <a href="#"><img src="images/youtube.svg" alt="youtube Logo" class="w-8 mt-5  h-8 brightness-0 invert"></img></a>
+    <a href="#"><img src="images/twitter.svg" alt="twitter Logo" class="w-8 mt-5  h-8 brightness-0 invert"></img></a>
+    </div>
+    </div>
+    </div>
+    
+        <p class="text-center text-sm mt-6">
+                  © 2026 Galaxy Bags
+        </p>
+    </footer>
+    <script src="reviewScript.js"></script>
+</body>
+</html>
+  
